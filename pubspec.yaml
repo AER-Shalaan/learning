@@ -1,0 +1,40 @@
+name: learning
+description: "A new Flutter project."
+publish_to: "none"
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.11.0
+
+dependencies:
+  cupertino_icons: ^1.0.8
+  dio: ^5.9.2
+  equatable: ^2.0.8
+  flutter:
+    sdk: flutter
+  flutter_bloc: ^9.1.1
+  get_it: null
+  injectable: null
+  json_annotation: ^4.9.0
+  logger: ^2.6.0
+  retrofit: ^4.9.0
+
+dev_dependencies:
+  build_runner: null
+  flutter_lints: ^6.0.0
+  flutter_test:
+    sdk: flutter
+
+  injectable_generator: null
+  json_serializable: ^6.10.0
+  retrofit_generator: ^10.0.1
+
+flutter:
+  uses-material-design: true
+
+flutter_assets:
+  assets_path: assets/
+  output_path: lib/core/values/
+  filename: image_paths.dart
+  ignore_comments: true
